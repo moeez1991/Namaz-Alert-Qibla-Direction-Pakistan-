@@ -1,0 +1,2 @@
+# Namaz-Alert-Qibla-Direction-Pakistan-
+🔒 App Locker Update  ✅ Faster biometric unlock (Fingerprint &amp; Face)  ✅ Swipe navigation between tabs  ✅ Dashboard pull-to-refresh  ✅ Log search &amp; audit filters  ✅ Show/hide password option  ✅ Improved login screens &amp; themes  ✅ Reduced battery usage  ✅ Fixed crashes, lock loops &amp; Android 11+ app loading issues  ✅ Enhanced security and stability
